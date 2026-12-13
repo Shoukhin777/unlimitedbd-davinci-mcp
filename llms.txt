@@ -1,0 +1,13 @@
+# UnlimitedBD DaVinci MCP
+
+> Local MCP server for minimized DaVinci Resolve scripting status and explicitly enabled creation of new scratch timelines.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Server](server.py)
+- [Adapter](core.py)
+- [Protocol tests](test_protocol.py)
+
+Limits: Local stdio only. Requires an independently installed compatible Resolve scripting module and running application for --resolve. Fixture mode is synthetic and labeled. No proprietary SDK or application is bundled. Default read-only; optional creation requires an explicit scratch project and Demo-prefixed unique timeline name. No arbitrary commands, remote shell, project deletion, render start, color grading or Fairlight DSP. No live Resolve editing/rendering certification. Do not expose the server to untrusted clients.
